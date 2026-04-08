@@ -1,0 +1,46 @@
+.rodape {
+  background: #020617;
+  color: white;
+  margin-top: 40px;
+  border-top: 1px solid #1e293b;
+}
+
+.rodape-container {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+.rodape-container div {
+  margin: 10px;
+}
+
+.rodape h2 {
+  color: #38bdf8;
+}
+
+.rodape h3 {
+  margin-bottom: 10px;
+}
+
+.rodape p {
+  color: #94a3b8;
+  margin: 5px 0;
+}
+
+.rodape-bottom {
+  text-align: center;
+  padding: 15px;
+  border-top: 1px solid #1e293b;
+  font-size: 14px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .rodape-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}

@@ -1,0 +1,54 @@
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+
+  background: #020617;
+  border-bottom: 1px solid #1e293b;
+}
+
+.cabecalho h1 {
+  color: #38bdf8;
+}
+
+/* Menu */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+nav button {
+  background: transparent;
+  border: none;
+  color: white;
+  margin: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+nav button:hover {
+  background: #1e293b;
+}
+
+/* Botão ativo */
+.ativo {
+  background: #38bdf8 !important;
+  color: black !important;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .cabecalho {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+    margin-top: 10px;
+  }
+}

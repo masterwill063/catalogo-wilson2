@@ -1,0 +1,15 @@
+/* Remove estilos conflitantes */
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0f172a;
+}
+
+/* Root ocupa tudo */
+#root {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
